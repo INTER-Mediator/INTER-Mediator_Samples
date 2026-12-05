@@ -12,7 +12,7 @@ use INTERMediator\DB\Support\ProtocolProcessing;
 class PDFSample implements ProtocolProcessing
 {
 
-    public function processing(array $contextData, ?array $options): void
+    public function processing(array $contextData, array|null $options): void
     {
         $prodId = $contextData[0]['id'];
         $prodName = $contextData[0]['name'];

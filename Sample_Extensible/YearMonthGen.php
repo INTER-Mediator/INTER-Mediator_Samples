@@ -18,7 +18,7 @@ use INTERMediator\DB\Extending\AfterRead;
 
 class YearMonthGen implements AfterRead
 {
-    public function doAfterReadFromDB($result): ?array
+    public function doAfterReadFromDB(array|null $result): array|null
     {
         $result = array();
         $year = 2010;

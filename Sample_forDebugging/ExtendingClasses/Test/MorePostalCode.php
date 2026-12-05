@@ -6,7 +6,7 @@ use INTERMediator\DB\UseSharedObjects;
 
 class MorePostalCode extends UseSharedObjects implements AfterRead
 {
-    public function doAfterReadFromDB($result): ?array
+    public function doAfterReadFromDB(array|null $result): array|null
     {
         return $result;
     }

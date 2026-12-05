@@ -19,7 +19,7 @@ use DateTime;
 
 class Extended_PDO extends PDO
 {
-    public function readFromDB(): ?array
+    public function readFromDB(): array|null
     {
         $result = parent::readFromDB();
         $dataSourceName = $this->dbSettings->getDataSourceName();

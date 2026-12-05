@@ -14,7 +14,7 @@ use INTERMediator\DB\UseSharedObjects;
 
 class ResetStart extends UseSharedObjects implements AfterRead
 {
-    public function doAfterReadFromDB($result): ?array
+    public function doAfterReadFromDB(array|null $result): array|null
     {
         $this->logger->setDebugMessage("[ResetStart::doAfterReadFromDB] " . var_export($result, true), 2);
         if (count($result) === 1) {

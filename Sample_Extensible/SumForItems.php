@@ -18,7 +18,7 @@ use INTERMediator\DB\Extending\AfterRead;
 
 class SumForItems implements AfterRead
 {
-    public function doAfterReadFromDB($result): ?array
+    public function doAfterReadFromDB(array|null $result): array|null
     {
         $sum = array();
         foreach ($result as $record) {

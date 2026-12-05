@@ -20,13 +20,13 @@ class ImportingSupport extends UseSharedObjects implements BeforeImport, BeforeC
         Logger::getInstance()->setDebugMessage("Calling ImportingSupport::doBeforeCreateToDB");
     }
 
-    public function doAfterCreateToDB($result): ?array
+    public function doAfterCreateToDB(array|null $result): array|null
     {
         Logger::getInstance()->setDebugMessage("Calling ImportingSupport::doAfterCreateToDB:" . var_export($result, true));
         return $result;
     }
 
-    public function doAfterImportToDB($result): ?array
+    public function doAfterImportToDB(array|null $result): array|null
     {
         Logger::getInstance()->setDebugMessage("Calling ImportingSupport::doAfterImportToDB:" . var_export($result, true));
         return $result;

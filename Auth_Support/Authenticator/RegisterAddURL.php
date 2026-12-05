@@ -7,7 +7,7 @@ use PragmaRX\Google2FA\Google2FA;
 
 class RegisterAddURL extends UseSharedObjects implements AfterRead
 {
-    public function doAfterReadFromDB($result): ?array
+    public function doAfterReadFromDB(array|null $result): array|null
     {
         $qrCodeUrl = '';
         $secret = $result[0]['secret'] ?? '';

@@ -33,7 +33,7 @@ class EnrollStart extends UseSharedObjects implements BeforeCreate, AfterImport
         $this->dbSettings->addValueWithField("hashedpasswd", "dummydummydummy");
     }
 
-    public function doAfterCreateToDB($result): ?array
+    public function doAfterCreateToDB(array|null $result): array|null
     {
         if (isset($result[0])) {
             $hash = $this->proxyObject->userEnrollmentStart($result[0]["id"]);
@@ -42,7 +42,7 @@ class EnrollStart extends UseSharedObjects implements BeforeCreate, AfterImport
         return $result;
     }
 
-    public function doAfterImportToDB($result): ?array
+    public function doAfterImportToDB(array|null $result): array|null
     {
         return $result;
     }

@@ -18,12 +18,12 @@ use INTERMediator\DB\Extending\AfterImport;
 
 class MailSending implements AfterImport
 {
-    public function doAfterCreateToDB($result)
+    public function doAfterCreateToDB(array|null $result): array|null
     {
         return $result;
     }
 
-    public function doAfterImportToDB($result): ?array
+    public function doAfterImportToDB(array|null $result): array|null
     {
         // TODO: Implement doAfterImportToDB() method.
     }
